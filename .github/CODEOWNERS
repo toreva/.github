@@ -1,0 +1,16 @@
+# =============================================================================
+# CODEOWNERS - toreva/.github (RECORD ONLY: no @handles, by design)
+# =============================================================================
+# Ownership per IAM DEC-2026-12-02-toreva-dotgithub-owner.md (toreva/iam #1107),
+# condition (d) as amended in toreva/iam #1116 (567c66ae).
+#
+# This file is a record, not a merge control. Nothing here requires code-owner
+# review: that would put a human in every merge, against the zero-approval
+# design. The control on this repo is the founder's Step 2 org ruleset (Sentinel
+# exact-head verdict required), which now targets toreva/.github.
+#
+# Never add @gapview01 (the fleet login in containment). Adding any handle, or a
+# toreva-sentinel grant or team, needs its own IAM ruling.
+#
+# actions/**, .github/**: iac-agent (CI/CD), Sentinel verdict via Step 2
+# profile/**, assets/**, README.md: brand-agent, Sentinel verdict via Step 2
