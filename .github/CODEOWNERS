@@ -7,7 +7,10 @@
 # This file is a record, not a merge control. Nothing here requires code-owner
 # review: that would put a human in every merge, against the zero-approval
 # design. The control on this repo is the founder's Step 2 org ruleset (Sentinel
-# exact-head verdict required), which now targets toreva/.github.
+# exact-head verdict required), which will target toreva/.github (Step 2,
+# pending the founder sitting). IAM read-back 2026-12-02 ~05:00Z: no ruleset
+# active on this repo yet (toreva/iam #1119, 01a24acf). Until then merges here
+# need an explicit founder merge OK.
 #
 # Never add @gapview01 (the fleet login in containment). Adding any handle, or a
 # toreva-sentinel grant or team, needs its own IAM ruling.
